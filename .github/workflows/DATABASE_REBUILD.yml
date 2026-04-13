@@ -75,7 +75,7 @@ jobs:
         run: .github/workflows/UNIQUE_REBUILD.ps1
       - name: 'SAVE & COMMIT'
         id: auto-commit-action
-        uses: stefanzweifel/git-auto-commit-action@v4
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: '[DATABASE REBUILD]'
           commit_options: '--signoff'
